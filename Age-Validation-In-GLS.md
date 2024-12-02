@@ -1,7 +1,7 @@
 # NEW LOAN
 
-For Non Individual Customer the Lower age limit is 3 years and there is no maximum limit for the same.]
-For Individual customer the lower age limit is 18 years and the Max age is 70 years(As of now)
+For Non Individual Customer the Lower age limit is 3 years and there is no maximum limit for the same.
+For Individual customer the lower age limit is 18 years and the Max age is 70 years(As of now) for applying the loan.
 
 # LOAN RENEWAL
 
@@ -15,5 +15,4 @@ For Individual customer the lower age limit is 18 years and the upper age limit 
  [Age Validation in Loan renewal Evidences.xlsx](https://github.com/user-attachments/files/17977338/Age.Validation.in.Loan.renewal.Evidences.xlsx)
 
 
-[Uploading Age Validation In Renewal sceen.xlsx…]()
 
