@@ -5,9 +5,15 @@ Journey and tracker
 [GLS Journey.xlsx](https://github.com/user-attachments/files/18330988/GLS.Journey.xlsx)
 
 [100338044_LoanAgreement.pdf](https://github.com/user-attachments/files/18341699/100338044_LoanAgreement.pdf)
+
 [Voucher_100338044.pdf](https://github.com/user-attachments/files/18341700/Voucher_100338044.pdf)
+
 [KFS_100338044.pdf](https://github.com/user-attachments/files/18341701/KFS_100338044.pdf)
+
 [Term sheet_100338044.pdf](https://github.com/user-attachments/files/18341702/Term.sheet_100338044.pdf)
+
 [Valuer Certificate_100338044.pdf](https://github.com/user-attachments/files/18341703/Valuer.Certificate_100338044.pdf)
+
 [Sanction Letter_100338044.pdf](https://github.com/user-attachments/files/18341704/Sanction.Letter_100338044.pdf)
+
 [Take Delivery Letter_100338044.pdf](https://github.com/user-attachments/files/18341705/Take.Delivery.Letter_100338044.pdf)
