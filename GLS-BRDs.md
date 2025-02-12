@@ -10,3 +10,7 @@ Here are sample BRDs of different CRs of GLS
 [Scenario New Gold Loan UAT.xlsx](https://github.com/user-attachments/files/18073969/Scenario.New.Gold.Loan.UAT.xlsx)
 
 [Status - New Gold Loan System -10-05-2024.xlsx](https://github.com/user-attachments/files/18073974/Status.-.New.Gold.Loan.System.-10-05-2024.xlsx)
+
+[Tenure Modification in_GLS_1.0 1.docx](https://github.com/user-attachments/files/18767891/Tenure.Modification.in_GLS_1.0.1.docx)
+
+[SDG_BRD_Nomination Validation_GLS_CR_1.0 2.docx](https://github.com/user-attachments/files/18767898/SDG_BRD_Nomination.Validation_GLS_CR_1.0.2.docx)
