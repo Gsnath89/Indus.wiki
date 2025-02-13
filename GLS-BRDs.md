@@ -14,3 +14,5 @@ Here are sample BRDs of different CRs of GLS
 [Tenure Modification in_GLS_1.0 1.docx](https://github.com/user-attachments/files/18767891/Tenure.Modification.in_GLS_1.0.1.docx)
 
 [SDG_BRD_Nomination Validation_GLS_CR_1.0 2.docx](https://github.com/user-attachments/files/18767898/SDG_BRD_Nomination.Validation_GLS_CR_1.0.2.docx)
+
+[BRD_MTM Collateral Value Integration_Finacle_GLS_1.0 6.docx](https://github.com/user-attachments/files/18781357/BRD_MTM.Collateral.Value.Integration_Finacle_GLS_1.0.6.docx)
