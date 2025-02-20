@@ -17,3 +17,6 @@ Journey and tracker
 [Sanction Letter_100338044.pdf](https://github.com/user-attachments/files/18341704/Sanction.Letter_100338044.pdf)
 
 [Take Delivery Letter_100338044.pdf](https://github.com/user-attachments/files/18341705/Take.Delivery.Letter_100338044.pdf)
+
+
+[Loan Renewal Journey.xlsx](https://github.com/user-attachments/files/18887609/Loan.Renewal.Journey.xlsx)
