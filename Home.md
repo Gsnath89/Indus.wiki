@@ -20,3 +20,6 @@ Journey and tracker
 
 
 [Loan Renewal Journey.xlsx](https://github.com/user-attachments/files/18887609/Loan.Renewal.Journey.xlsx)
+
+
+[S2-Subscriber_Details_Change.pdf](https://github.com/user-attachments/files/19205200/S2-Subscriber_Details_Change.pdf)
