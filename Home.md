@@ -23,3 +23,9 @@ Journey and tracker
 
 
 [S2-Subscriber_Details_Change.pdf](https://github.com/user-attachments/files/19205200/S2-Subscriber_Details_Change.pdf)
+
+
+[Ornament List Karatage and ROI Changes Scenarios and Evidences.xlsx](https://github.com/user-attachments/files/20208115/Ornament.List.Karatage.and.ROI.Changes.Scenarios.and.Evidences.xlsx)
+
+
+[Finacle Account Creation and Disb.xlsx](https://github.com/user-attachments/files/20208122/Finacle.Account.Creation.and.Disb.xlsx)
